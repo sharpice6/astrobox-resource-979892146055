@@ -1,0 +1,58 @@
+{
+  "item": {
+    "id": "979892146055",
+    "restype": "watchface",
+    "name": "贪吃蛇大作战",
+    "description": "⚠️本游戏为原生游戏，注意支持的型号和固件有限，请确认你的型号和固件版本符合如下列表，不匹配的型号和固件不予退款⚠️\n米环10：3.1.33\n米环9：3.1.35\n米环11： 4.100.179 \n米环9Pro：3.1.190\n米环10Pro： 3.101.043 \n红米6： 3.100.043\n\n手掌上的大作战！\n- 双模式爽玩 ：单人乱斗称霸全场，4队8蛇团战(人机)并肩作战，队友不碰撞、阵亡秒复活，3分钟一局，节奏紧凑停不下来！\n- 真人对战AI ：7条性格迥异的AI蛇同场竞技，逼真走位、贴身缠斗，摇杆拖动随心转向，小屏也有大操作！\n- 魔法屋换装 ：16套炫酷蛇身皮肤，4页精挑细选，金币购买自由装备，做全场最靓的那条蛇！\n- 奖励系统完善 ：击杀得金币、长度换奖励，团战按名次加成，最高700金币等你收入囊中！\n- 数据全保留 ：金币、最佳战绩、总击杀自动存档，表盘与游戏无缝同步，进度永不丢失！\n- 贴心自定义 ：5档帧率随心调，屏幕常亮不掉线，随机昵称每局焕新！\n原生运行丝滑流畅。小屏幕，大战场——你，敢来吞并全场吗？\n\n交流群：839861515\n售后QQ群：920118691\n🔑进群答案：会",
+    "preview": [
+      "media/贪吃蛇大作战-03-高光.png",
+      "media/贪吃蛇大作战-01-首页.png",
+      "media/贪吃蛇大作战-02-魔法屋.png",
+      "media/贪吃蛇大作战_声明.png"
+    ],
+    "icon": "media/tcs.png",
+    "cover": "media/tcs.png",
+    "author": [
+      {
+        "name": "YGAME",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.13.2",
+      "file_name": "downloads/snake-rw6-100043.bin",
+      "versionCode": 68866
+    },
+    "xmb10": {
+      "version": "1.13.2",
+      "file_name": "downloads/snake-mb10-33.bin",
+      "versionCode": 68866
+    },
+    "xmb10p": {
+      "version": "1.13.2",
+      "file_name": "downloads/snake-10pro-043.bin",
+      "versionCode": 68866
+    },
+    "xmb11": {
+      "version": "1.13.2",
+      "file_name": "downloads/tcs-m11-4179.bin",
+      "versionCode": 68866
+    },
+    "xmb9": {
+      "version": "1.13.2",
+      "file_name": "downloads/snake-m9-35.bin",
+      "versionCode": 68866
+    },
+    "xmb9p": {
+      "version": "1.13.2",
+      "file_name": "downloads/snake-9p-190.bin",
+      "versionCode": 68866
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
