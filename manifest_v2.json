@@ -22,34 +22,34 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/snake-rw6-100043.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     },
     "xmb10": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/snake-mb10-33.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     },
     "xmb10p": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/snake-10pro-043.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     },
     "xmb11": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/tcs-m11-4179.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     },
     "xmb9": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/snake-m9-35.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     },
     "xmb9p": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/snake-9p-190.bin",
-      "versionCode": 68866
+      "versionCode": 69632
     }
   },
   "ext": {
